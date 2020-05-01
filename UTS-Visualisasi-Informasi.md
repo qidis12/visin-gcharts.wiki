@@ -98,8 +98,34 @@ Kemudian untuk menampilkan grafiknya kita perlu mengupdate file views/visin.php
 ![v4](https://user-images.githubusercontent.com/43957717/80808513-e8f17300-8be9-11ea-8794-b190a78e9159.JPG)
 
 
-### Hasil visualisasi
+### Hasil visualisasi dan menjalankan browser
+
+![hasil](https://user-images.githubusercontent.com/43957717/80821137-65904b80-8c02-11ea-81da-1ebd82e1245f.JPG)
 
 1. 
+
+![g1region](https://user-images.githubusercontent.com/43957717/80821382-cfa8f080-8c02-11ea-83e0-56b1d3f5961b.JPG)
+
+Disini algoritma konversi yang terjadi adalah jika terdapat region yang sama dalam region maka jumlah units bertambah.
+
+
+2. 
+
+![g2](https://user-images.githubusercontent.com/43957717/80821384-d0418700-8c02-11ea-9fba-78a6a8fa919e.JPG)
+
+Disini algoritma konversi yang terjadi adalah jika terdapat sales yang sama dalam rep maka jumlah units bertambah.
+
+3. 
+
+![g3](https://user-images.githubusercontent.com/43957717/80821386-d172b400-8c02-11ea-9a41-a0360b41763d.JPG)
+
+Disini algoritma konversi yang terjadi juga sama jika terdapat produk yang sama dalam item maka jumlah units bertambah.
+
+4. 
+
+![g4](https://user-images.githubusercontent.com/43957717/80821381-cddf2d00-8c02-11ea-93ff-936a352ce6a2.JPG)
+
+bar chart yang ini memiliki algoritma fungsi yang sedikit berbeda karena memiliki 2 data yang dibandingkan menjadi 1 variabel
+
 
 
