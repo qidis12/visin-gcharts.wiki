@@ -54,6 +54,7 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
    Format Tabulasi
    Format tabulasi yang kita harapkan adalah:
    Central=n , West = n , East=n
+
    Algoritma Konversi
    Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga menjadi tabulasi yang diharapkan. Ikuti 
    algoritma berikut untuk membuatnya:
@@ -62,4 +63,43 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
    2. Lakukan perulangan untuk setiap data.
    3. Jika belum terdapat region yang sama didalam C simpan variabel region dan unit.
    4. Jika terdapat region yang sama dalam C maka jumlahkan unit.
+
+   algoritmanya dikonversikan ke php dan dimasukkan di file controllers/Visin.php
+
+![2region](https://user-images.githubusercontent.com/43957717/80808141-14279280-8be9-11ea-8430-ef81565a3907.JPG)
+
+- Data Penjualan Berdasarkan Sales
+  Proses pengolahan data untuk mengerjakan problem statement ini adalah seperti pada visualisasi sebelumnya. Pada bagian 
+  ini akan ditampilkan kode-kode yang berkaitan dengan visualisasi yang dimaksud.
+
+ Untuk membuat visualisasi penjualan berdasarkan sales, update file controllers/Visin.php sehigga menjadi seperti berikut:
+
+![3seles](https://user-images.githubusercontent.com/43957717/80808218-40dbaa00-8be9-11ea-9322-f34868d30a28.JPG)
+
+- Data Penjualan Berdasarkan Produk
+
+Update file controllers/Visin.php
+
+![4produk](https://user-images.githubusercontent.com/43957717/80808298-72ed0c00-8be9-11ea-87e4-061a338a66d4.JPG)
+
+- Data Penjualan Berdasarkan Bulan di Tahun Tertentu
+Struktur data yang diharapkan untuk menampilkan data penjualan berdasdarkan bulan di tahun tertentu adalah sebagai berikut:
+
+![5bulanan](https://user-images.githubusercontent.com/43957717/80808355-90ba7100-8be9-11ea-8f05-5b0ea3079bce.JPG)
+
+Kemudian untuk menampilkan grafiknya kita perlu mengupdate file views/visin.php
+
+![v1api](https://user-images.githubusercontent.com/43957717/80808518-eabb3680-8be9-11ea-8f82-d345a79174f2.JPG)
+
+![v2](https://user-images.githubusercontent.com/43957717/80808519-eb53cd00-8be9-11ea-8739-41fab81d3e8e.JPG)
+
+![v3](https://user-images.githubusercontent.com/43957717/80808507-e7c04600-8be9-11ea-9fe1-86415156ac85.JPG)
+
+![v4](https://user-images.githubusercontent.com/43957717/80808513-e8f17300-8be9-11ea-8794-b190a78e9159.JPG)
+
+
+### Hasil visualisasi
+
+1. 
+
 
